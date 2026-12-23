@@ -15,19 +15,22 @@ evals/
 │   ├── edit-two-world-reskin.md       # edit: partial per-slide re-skin + targeted edits + notes (replayed real request)
 │   ├── edit-claude-tag-comment-revisions.md # edit: apply five reviewer comments to a finished deck (1-based→0-based indexing trap)
 │   ├── edit-every-consulting-rebuild.md  # edit: full visual-system rebuild into a documented brand
-│   └── edit-claude-tag-review-loop.md # edit: find-and-fix five render-only defects (no defect list given)
+│   ├── edit-claude-tag-review-loop.md # edit: find-and-fix five render-only defects (no defect list given)
+│   └── edit-claude-tag-slack-fidelity.md # edit: make a Slack-UI mock actually read as real Slack (no checklist)
 ├── judges/        # judge briefs (how results are scored)
 │   ├── create-judge.md   # 7-dimension blind scoring for from-scratch decks
 │   ├── edit-judge.md     # 6-dimension blind scoring for edit quality
 │   ├── edit-auditor.md   # forensic fidelity audit (machine-assisted, non-aesthetic)
 │   ├── edit-auditor-two-world.md  # task-specific audit: world map, thread continuity, notes validity
 │   ├── edit-auditor-claude-tag-comment-revisions.md # answer-key audit: five-comment execution + indexing trap
-│   └── edit-auditor-claude-tag.md # answer-key audit: scores found/fixed/verified against the 5-defect manifest
+│   ├── edit-auditor-claude-tag.md # answer-key audit: scores found/fixed/verified against the 5-defect manifest
+│   └── edit-auditor-claude-tag-slack-fidelity.md # answer-key audit: Slack-fidelity tell manifest (dropped text, chrome)
 ├── assets/        # committed task inputs (only when a task needs a fixed real artifact)
 │   ├── two-world-reskin-input.pptx    # the real 18-slide ink-v1 deck the request started from
 │   ├── claude-tag-comment-revisions/  # comment-revisions-input.pptx — the 12-slide Claude Tag (Slack-UI) deck pre-revision
 │   ├── every-consulting-rebuild/      # the 15-slide source deck + brand guidelines/assets
-│   └── claude-tag-review-loop/        # claude-tag-v1-buggy.pptx — the 12-slide deck with all 5 defects present
+│   ├── claude-tag-review-loop/        # claude-tag-v1-buggy.pptx — the 12-slide deck with all 5 defects present
+│   └── claude-tag-slack-fidelity/     # slack-wireframe-input.pptx — the 12-slide Slack-UI mock with the tells present
 ├── scripts/
 │   └── blind.py   # anonymizes two arms' renders into deck-A/deck-B for the judges
 └── results/       # one markdown verdict log per run (committed; heavy artifacts stay local)
